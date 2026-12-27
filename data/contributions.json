@@ -1,17 +1,17 @@
 {
   "username": "rajkiranraj",
-  "generated_at": "2026-12-26T13:11:59Z",
+  "generated_at": "2026-12-27T13:24:32Z",
   "range": {
-    "start": "2025-12-21",
-    "end": "2026-12-26"
+    "start": "2025-12-28",
+    "end": "2026-12-27"
   },
-  "total_contributions": 1250,
-  "active_days": 278,
+  "total_contributions": 1241,
+  "active_days": 275,
   "avg_per_active_day": 4.5,
   "current_streak": {
-    "length": 11,
+    "length": 12,
     "start": "2026-12-15",
-    "end": "2026-12-25"
+    "end": "2026-12-26"
   },
   "longest_streak": {
     "length": 130,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 11
+      "total": 1
     },
     {
       "month": "2026-01",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 69
+      "total": 70
     }
   ],
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 1
-    },
-    {
-      "date": "2025-12-22",
-      "count": 2
-    },
-    {
-      "date": "2025-12-23",
-      "count": 4
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 3
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0
@@ -1559,6 +1531,10 @@
     },
     {
       "date": "2026-12-26",
+      "count": 1
+    },
+    {
+      "date": "2026-12-27",
       "count": 0
     }
   ]
